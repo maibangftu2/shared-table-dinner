@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shared Table Dinner — Connecting People Through Dinner & Activities in Saigon</title>
+  <meta name="description" content="Join Saigon's most curated dinner community. Meet incredible people, share unforgettable meals, and build lasting friendships. Just show up... and share your time!">
+  <meta name="keywords" content="shared dinner, saigon dinner club, expat community vietnam, social dining, supper club HCMC">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shared Table Dinner — Where Strangers Become Friends">
+  <meta property="og:description" content="Connecting people through dinner & activities in Saigon. A curated community for those who believe the best conversations happen over good food.">
+  <meta property="og:image" content="assets/hero-bg.png">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo shared dinner.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Mobile overlay -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ========== 1. NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-logo">
+        <img src="logo shared dinner.png" alt="Shared Table Dinner" id="navLogo">
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="navbar-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="https://www.instagram.com/sharedtime.sgn/" target="_blank" class="nav-ig" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="#join" class="nav-cta">Join Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== 2. HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/hero-bg.png" alt="Shared dinner community gathering" id="heroBgImg">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Saigon's Most Curated Dinner Community</p>
+      <h1>
+        Just show up...<br>
+        and <span class="script-text">share your time!</span>
+      </h1>
+      <p class="hero-subtitle">
+        Like meeting your friends' friends...<br>
+        but everyone <em>actually</em> clicks.
+      </p>
+      <div class="hero-cta-wrap">
+        <a href="#experiences" class="btn-primary" id="heroCta">
+          <span>Check it out</span>
+          <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== 3. ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="section-inner">
+      <div class="about-content">
+        <div class="about-text reveal">
+          <div class="divider" style="margin-left:0; max-width:200px;">
+            <span class="divider-icon">✦</span>
+          </div>
+          <h2>
+            New city.<br>
+            <span class="italic-accent">No friends yet.</span><br>
+            We've all been there.
+          </h2>
+          <p>
+            Moving to a new city is exciting — but also lonely. The apps don't work, the networking events feel forced, and making <em>real</em> friends as an adult? Nearly impossible.
+          </p>
+          <p>
+            <strong>Shared Table Dinner</strong> was born from that exact feeling. We create curated, intimate gatherings where strangers become friends over incredible food, heartfelt conversation, and a good playlist.
+          </p>
+          <p>
+            No small talk. No business cards. Just genuine human connection — the kind that makes a new city feel like home.
+          </p>
+          <span class="brand-tag">where strangers become friends</span>
+        </div>
+
+        <div class="about-image film-grain reveal-right">
+          <img src="assets/gallery/gallery-3.png" alt="Community gathering at sunset in Saigon" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Stats Bar -->
+      <div class="stats-bar reveal">
+        <div class="stat-item">
+          <div class="stat-number" data-target="200" data-suffix="+">0</div>
+          <div class="stat-label">Happy Guests</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="10" data-suffix="+">0</div>
+          <div class="stat-label">Dinners Hosted</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="15" data-suffix="+">0</div>
+          <div class="stat-label">Nationalities</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100" data-suffix="%">0</div>
+          <div class="stat-label">Came Back</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 4. EXPERIENCES ========== -->
+  <section class="section experiences" id="experiences">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="script-text">What we do</span>
+        <h2>Your Next <span class="italic-accent">Unforgettable</span> Night</h2>
+        <p>Four unique ways to connect, share, and build friendships that last.</p>
+      </div>
+
+      <div class="experiences-grid stagger-children">
+        <!-- Supper Club -->
+        <div class="experience-card film-grain" id="expSupperClub">
+          <img src="assets/events/supper-club.png" alt="Supper Club — Friday night dinner" loading="lazy">
+          <div class="experience-card-overlay">
+            <span class="experience-tag">Every Friday</span>
+            <h3>Supper Club</h3>
+            <p>An intimate dinner for 10–14 guests with a secret menu, live DJ spinning R&B, and a complimentary welcome drink. Come alone, leave with friends.</p>
+            <span class="experience-detail">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              Secret Rooftop Location
+            </span>
+          </div>
+        </div>
+
+        <!-- Round Table -->
+        <div class="experience-card film-grain" id="expRoundTable">
+          <img src="assets/events/round-table.png" alt="Round Table Dinner — Thursday intimate gathering" loading="lazy">
+          <div class="experience-card-overlay">
+            <span class="experience-tag">Thursdays</span>
+            <h3>Round Table</h3>
+            <p>Just 6 guests. One round table. Deep, meaningful conversation over a curated Vietnamese feast. The most intimate way to meet your next best friend.</p>
+            <span class="experience-detail">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              6 Guests Only
+            </span>
+          </div>
+        </div>
+
+        <!-- Sport Club -->
+        <div class="experience-card film-grain" id="expSportClub">
+          <img src="assets/events/sport-club.png" alt="Sport Club — Morning runs and activities" loading="lazy">
+          <div class="experience-card-overlay">
+            <span class="experience-tag">Weekends</span>
+            <h3>Sport Club</h3>
+            <p>Morning runs along the Saigon River, sunset yoga, and pickup games. Because friendships built through sweat last forever.</p>
+            <span class="experience-detail">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              All Fitness Levels Welcome
+            </span>
+          </div>
+        </div>
+
+        <!-- Visa Getaway -->
+        <div class="experience-card film-grain" id="expVisaGetaway">
+          <img src="assets/events/visa-getaway.png" alt="Visa Getaway — Weekend trips with the community" loading="lazy">
+          <div class="experience-card-overlay">
+            <span class="experience-tag">Coming Soon</span>
+            <h3>Visa Getaway</h3>
+            <p>Curated weekend escapes to Cambodia, Thailand, or the Vietnamese countryside. Turn your visa run into the trip of a lifetime — with people you actually want to travel with.</p>
+            <span class="experience-detail">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              Join the Waitlist
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 5. NEXT EVENT ========== -->
+  <section class="section next-event" id="next-event">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="script-text">Mark your calendar</span>
+        <h2>Next Shared Table</h2>
+        <p>Your seat is waiting. Limited spots available.</p>
+      </div>
+
+      <div class="event-card reveal-scale">
+        <div class="event-countdown" id="eventCountdown">
+          <div class="countdown-item">
+            <div class="countdown-number" id="countDays">00</div>
+            <div class="countdown-label">Days</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="countHours">00</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="countMinutes">00</div>
+            <div class="countdown-label">Minutes</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="countSeconds">00</div>
+            <div class="countdown-label">Seconds</div>
+          </div>
+        </div>
+
+        <div class="event-info">
+          <h3>Supper Club — Edition No.4</h3>
+          <div class="event-meta">
+            <span class="event-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Friday, April 18
+            </span>
+            <span class="event-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              7:00 PM — Late
+            </span>
+            <span class="event-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Secret Location, D.2
+            </span>
+          </div>
+          <p class="event-description">
+            "A night of incredible food, soulful music, and conversations with people you'll actually want to see again."
+          </p>
+          <a href="#join" class="btn-primary">
+            <span>Reserve Your Seat</span>
+            <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 6. GALLERY ========== -->
+  <section class="section gallery" id="gallery">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="script-text">Our memories</span>
+        <h2>Moments That <span class="italic-accent">Matter</span></h2>
+        <p>Snapshots from the table. Every photo tells a story of connection.</p>
+      </div>
+
+      <div class="gallery-grid stagger-children">
+        <div class="gallery-item film-grain">
+          <img src="assets/gallery/gallery-1.png" alt="Friends cheering at dinner" loading="lazy">
+          <div class="gallery-item-overlay"></div>
+        </div>
+        <div class="gallery-item film-grain">
+          <img src="assets/gallery/gallery-2.png" alt="Hands sharing Vietnamese food" loading="lazy">
+          <div class="gallery-item-overlay"></div>
+        </div>
+        <div class="gallery-item film-grain">
+          <img src="assets/gallery/gallery-4.png" alt="New friends meeting on rooftop" loading="lazy">
+          <div class="gallery-item-overlay"></div>
+        </div>
+        <div class="gallery-item film-grain">
+          <img src="assets/gallery/gallery-5.png" alt="Group photo at dinner" loading="lazy">
+          <div class="gallery-item-overlay"></div>
+        </div>
+        <div class="gallery-item film-grain">
+          <img src="assets/gallery/gallery-6.png" alt="DJ at dinner party" loading="lazy">
+          <div class="gallery-item-overlay"></div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-lg);">
+        <a href="https://www.instagram.com/sharedtime.sgn/" target="_blank" class="gallery-ig-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          See more on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 7. TESTIMONIALS ========== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="script-text">What they say</span>
+        <h2>Stories From <span class="italic-accent">the Table</span></h2>
+      </div>
+
+      <div class="testimonials-slider reveal" id="testimonialSlider">
+        <div class="testimonials-track" id="testimonialTrack">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              I moved to Saigon knowing no one. After one dinner, I left with five new friends I still hang out with every week. This is the community I was looking for.
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">S</div>
+              <div class="testimonial-name">
+                <strong>Sarah K.</strong>
+                <span>Digital Nomad from Australia</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              It's not just a dinner — it's a carefully curated experience. The food is incredible, the music sets the perfect mood, and somehow everyone at the table just... clicks.
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">M</div>
+              <div class="testimonial-name">
+                <strong>Marcus T.</strong>
+                <span>Entrepreneur from Germany</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              I've been to many networking events in Saigon. This is nothing like that. It feels like being invited to a friend's dinner party — except the friend somehow knows exactly who you need to meet.
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">L</div>
+              <div class="testimonial-name">
+                <strong>Lisa N.</strong>
+                <span>Creative Director from South Korea</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              The Supper Club made Saigon feel like home for the first time. Two months in, and these are now the people I call when I want to explore the city. Thank you for creating this.
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">J</div>
+              <div class="testimonial-name">
+                <strong>James C.</strong>
+                <span>English Teacher from Canada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-dots" id="testimonialDots">
+          <button class="testimonial-dot active" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial-dot" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial-dot" data-index="2" aria-label="Testimonial 3"></button>
+          <button class="testimonial-dot" data-index="3" aria-label="Testimonial 4"></button>
+        </div>
+
+        <div class="testimonial-nav">
+          <button class="testimonial-arrow" id="testimonialPrev" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <button class="testimonial-arrow" id="testimonialNext" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 8. HOW IT WORKS ========== -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <span class="script-text">Simple as that</span>
+        <h2>How It <span class="italic-accent">Works</span></h2>
+        <p>Three simple steps to your next unforgettable night.</p>
+      </div>
+
+      <div class="steps-grid stagger-children">
+        <div class="step-item">
+          <div class="step-number">01</div>
+          <h3>Join the Waitlist</h3>
+          <p>Sign up with your email and tell us a little about yourself. We curate every table to make sure the chemistry is just right.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">02</div>
+          <h3>Get Your Invite</h3>
+          <p>When the next edition drops, you'll receive a personal invite with the date, menu preview, and a secret location reveal 24 hours before.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">03</div>
+          <h3>Show Up & Connect</h3>
+          <p>Arrive, enjoy a welcome drink, and let the night unfold. Great food, soulful music, and people you'll actually want to see again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 9. JOIN / CTA ========== -->
+  <section class="section join-section" id="join">
+    <div class="section-inner section-narrow">
+      <div class="join-content reveal">
+        <span class="script-text">Your seat is waiting</span>
+        <h2>Ready to Join <span class="italic-accent">the Table?</span></h2>
+        <p>
+          Drop your email below and be the first to know when the next Shared Table opens. Spots are limited — we keep it intimate for a reason.
+        </p>
+
+        <form class="join-form" id="joinForm">
+          <input type="email" placeholder="Enter your email" required id="joinEmail" aria-label="Email address">
+          <button type="submit" id="joinSubmit">Join Waitlist</button>
+        </form>
+
+        <p class="join-note">No spam. Just invites to unforgettable nights. Unsubscribe anytime.</p>
+
+        <div class="divider" style="margin-top: var(--space-xl);">
+          <span class="divider-icon" style="color: rgba(250,247,238,0.3);">✦</span>
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: var(--space-md); margin-top: var(--space-md);">
+          <a href="https://www.instagram.com/sharedtime.sgn/" target="_blank" class="btn-secondary" style="padding: 0.7rem 1.5rem; font-size: 0.85rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            Follow Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 10. FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo shared dinner.png" alt="Shared Table Dinner">
+        <p>Connecting people through dinner & activities in Saigon. Just show up... and share your time!</p>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.instagram.com/sharedtime.sgn/" target="_blank" aria-label="Follow us on Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="mailto:hello@sharedtabledinner.com" aria-label="Email us">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Shared Table Dinner. Made with ♡ in Saigon.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="index.js"></script>
+</body>
+</html>
