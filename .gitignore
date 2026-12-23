@@ -1,3 +1,13 @@
 .DS_Store
 Screenshot*.png
 *.jpg
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.bak
+*.log
